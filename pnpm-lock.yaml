@@ -171,7 +171,7 @@ importers:
         version: 5.10.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)
       spacetime:
         specifier: ^7.17.0
-        version: 7.17.0
+        version: 7.18.0
       timezone-soft:
         specifier: ^1.7.0
         version: 1.7.0
@@ -1805,8 +1805,8 @@ packages:
     resolution: {integrity: sha512-LbrmJOMUSdEVxIKvdcJzQC+nQhe8FUZQTXQy6+I75skNgn3OoQ0DZA8YnFa7gp8tqtL3KPf1kmo0R5DoApeSGQ==}
     engines: {node: '>=0.10.0'}
 
-  spacetime@7.17.0:
-    resolution: {integrity: sha512-DIM3Kr6xyk84O2163pKQPc0WsworRDOc+ztbUr2DZY7bVixvq6Ppwt2av2YaYXhSKha+gMIDPgLektwQaISLgw==}
+  spacetime@7.18.0:
+    resolution: {integrity: sha512-XDlOFsZ4CsHt4AeA2Xf6J0+g9Yc5BT40JXzP7hLHEDtecABCZoOdSbSMRuzkngiGkGgZqzZLxawsLBp8ALifvA==}
     engines: {node: '>=18.0.0'}
 
   std-env@4.3.0:
@@ -3367,7 +3367,7 @@ snapshots:
 
   source-map@0.5.7: {}
 
-  spacetime@7.17.0: {}
+  spacetime@7.18.0: {}
 
   std-env@4.3.0: {}
 
